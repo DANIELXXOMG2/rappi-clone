@@ -4,27 +4,59 @@
     "slug": "rappi-clone",
     "version": "1.0.0",
     "orientation": "portrait",
-    "icon": "./assets/icon.png",
-    "userInterfaceStyle": "light",
-    "newArchEnabled": true,
+"icon": "./assets/icon.png",
+  "userInterfaceStyle": "light",
+  "scheme": "rappi-clone",
     "splash": {
       "image": "./assets/splash-icon.png",
       "resizeMode": "contain",
-      "backgroundColor": "#ffffff"
+      "backgroundColor": "#FFF8E1"
     },
     "ios": {
-      "supportsTablet": true
+      "supportsTablet": true,
+      "bundleIdentifier": "com.rappi.clone",
+      "infoPlist": {
+        "NSLocationWhenInUseUsageDescription": "We need your location to show nearby stores"
+      }
     },
     "android": {
       "adaptiveIcon": {
         "foregroundImage": "./assets/adaptive-icon.png",
-        "backgroundColor": "#ffffff"
+        "backgroundColor": "#FFF8E1"
       },
-      "edgeToEdgeEnabled": true,
-      "predictiveBackGestureEnabled": false
+      "edgeToEdgeEnabled": false,
+      "predictiveBackGestureEnabled": false,
+      "package": "com.rappi.clone",
+      "permissions": [
+        "ACCESS_FINE_LOCATION",
+        "ACCESS_COARSE_LOCATION"
+      ]
     },
     "web": {
-      "favicon": "./assets/favicon.png"
+      "favicon": "./assets/favicon.png",
+      "bundler": "metro"
+    },
+    "plugins": [
+      "expo-router",
+      [
+        "expo-secure-store",
+        {
+          "keychainAccessible": "WHEN_UNLOCKED_THIS_DEVICE_ONLY"
+        }
+      ]
+    ],
+    "experiments": {},
+    "extra": {
+      "EXPO_PUBLIC_FIREBASE_API_KEY": "AIzaSyCH_LYZ0c23UG2_G9d3GLIzF17aZWWb2PE",
+      "EXPO_PUBLIC_FIREBASE_AUTH_DOMAIN": "rappi-clone-2025.firebaseapp.com",
+      "EXPO_PUBLIC_FIREBASE_PROJECT_ID": "rappi-clone-2025",
+      "EXPO_PUBLIC_FIREBASE_STORAGE_BUCKET": "rappi-clone-2025.firebasestorage.app",
+      "EXPO_PUBLIC_FIREBASE_MESSAGING_SENDER_ID": "1089402168404",
+      "EXPO_PUBLIC_FIREBASE_APP_ID": "1:1089402168404:web:cfbbcb611264b7555d39c1",
+      "EXPO_PUBLIC_FIREBASE_DATABASE_URL": "https://rappi-clone-2025.firebaseio.com",
+      "EXPO_PUBLIC_GOOGLE_WEB_CLIENT_ID": "1089402168404-hkk4ps8ja22a6pkst39a3l3u0gm8emm9.apps.googleusercontent.com",
+      "EXPO_PUBLIC_GOOGLE_IOS_CLIENT_ID": "1089402168404-viohk2jbuior9pfam3e9eqjj50ml257a.apps.googleusercontent.com",
+      "EXPO_PUBLIC_GOOGLE_ANDROID_CLIENT_ID": "1089402168404-hkk4ps8ja22a6pkst39a3l3u0gm8emm9.apps.googleusercontent.com"
     }
   }
 }
